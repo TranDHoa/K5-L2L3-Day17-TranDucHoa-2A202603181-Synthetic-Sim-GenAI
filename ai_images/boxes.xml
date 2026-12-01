@@ -2,56 +2,6 @@
 <annotations>
   <version>1.1</version>
   <meta>
-    <job>
-      <id>24</id>
-      <size>24</size>
-      <mode>annotation</mode>
-      <overlap>0</overlap>
-      <bugtracker />
-      <created>2026-12-01 14:42:04.523408+00:00</created>
-      <updated>2026-12-01 14:53:34.736044+00:00</updated>
-      <subset>default</subset>
-      <start_frame>0</start_frame>
-      <stop_frame>23</stop_frame>
-      <frame_filter />
-      <segments>
-        <segment>
-          <id>24</id>
-          <start>0</start>
-          <stop>23</stop>
-          <url>http://localhost:8080/api/jobs/24/dataset/export/api/jobs/24</url>
-        </segment>
-      </segments>
-      <owner>
-        <username>hoa</username>
-        <email>hoa06090204@gmail.com</email>
-      </owner>
-      <assignee />
-      <labels>
-        <label>
-          <name>person</name>
-          <color>#ff3333</color>
-          <type>rectangle</type>
-          <attributes>
-          </attributes>
-        </label>
-        <label>
-          <name>car</name>
-          <color>#00aaff</color>
-          <type>rectangle</type>
-          <attributes>
-          </attributes>
-        </label>
-        <label>
-          <name>bus</name>
-          <color>#ffcc00</color>
-          <type>rectangle</type>
-          <attributes>
-          </attributes>
-        </label>
-      </labels>
-    </job>
-    <dumped>2026-12-01 14:54:16.631738+00:00</dumped>
     <task>
       <name>Day17-ai-images</name>
     </task>
